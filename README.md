@@ -1,4 +1,4 @@
-<img width="736" height="1403" alt="image" src="https://github.com/user-attachments/assets/a5b220fe-7e24-46dc-a552-c218ab0452b5" /><div align="center">
+<div align="center">
 
 <img src="https://i.pinimg.com/736x/c9/53/bd/c953bd9ca25666bb46c406bba69be079.jpg" width="25%" align="right" />
 
@@ -26,4 +26,3 @@
 
 <br><br>
 </div>
-
